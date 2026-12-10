@@ -1,13 +1,8 @@
 package tn.esprit.farahtbini4cce10.web.dto;
-
 import jakarta.validation.constraints.*;
 import java.math.BigDecimal;
 import tn.esprit.farahtbini4cce10.domain.CategorieVehicule;
 
-/**
- * DTO de requête : données saisies par l'utilisateur pour créer ou modifier un véhicule.
- * Pas d'id ni de statut (assignés par le système).
- */
 public record VehiculeRequestDTO(
         @NotBlank(message = "L'immatriculation est obligatoire")
         @Pattern(regexp = "\\d{3}TU\\d{4}", message = "Format attendu : 120TU1001")
